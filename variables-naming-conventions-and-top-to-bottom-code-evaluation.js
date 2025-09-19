@@ -24,9 +24,9 @@ Things to reflect on:
   
 */
 
-let a = "Alice";
-let b = 5;
-let c = 20;
-let d = a + " bought " + b + " items for $" + c + ".";
+let customerName = "Alice";
+let quantity = 5;
+let totalPrice = 20;
+let message = customerName + " bought " + quantity + " items for $" + totalPrice + ".";
 
-console.log(d);
+console.log(message);
